@@ -24,8 +24,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/petsoi/coronet.git",
-                    "tag": "v0.9.0",
-                    "commit": "f0c3cc3a120cdc2a1bf8f11bdde31d0c6b585995"
+                    "tag": "v0.9.1",
+                    "commit": "c94752bd88f479f94a3abd946fec71a82de3deaf"
                 },
                 "cargo-sources.json",
                 {
